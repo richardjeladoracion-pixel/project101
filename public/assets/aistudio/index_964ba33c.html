@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of YOUR NAME: web developer and open source contributor.">
+  <title>YOUR NAME | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#about">YOUR NAME</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#opensource">Open Source</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" class="theme-btn" aria-label="Toggle dark theme">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <h1>I build open, accessible web software.</h1>
+      <p class="title">Junior Web Developer | CIT 240 Open Source Programming</p>
+      <p>Hi, I'm YOUR NAME. I'm a student learning to build for the web with HTML, CSS, JavaScript, Python, and Git. My goal is to work as a full-stack developer and contribute to open source projects that people actually use.</p>
+      <p class="links">
+        <a class="btn" href="https://github.com/YOUR-USERNAME">GitHub profile</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn profile</a>
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <div class="skill-grid">
+        <article><h3>Languages</h3><ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>PHP</li></ul></article>
+        <article><h3>Tools</h3><ul class="badges"><li>Git</li><li>GitHub</li><li>Docker</li><li>Linux</li><li>VS Code</li></ul></article>
+        <article><h3>Databases</h3><ul class="badges"><li>MySQL</li><li>SQLite</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="backend">Backend</button>
+      </div>
+      <div class="project-grid">
+        <article class="card" data-category="web">
+          <img src="assets/project1.png" alt="Screenshot of Project One" loading="lazy">
+          <h3>Project One: Task Tracker</h3>
+          <p>A to-do app with local storage and category filters. Replace with your own description.</p>
+          <ul class="badges"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="card-links"><a href="https://github.com/YOUR-USERNAME/project-one">Source code</a> <a href="https://YOUR-USERNAME.github.io/project-one">Live demo</a></p>
+        </article>
+        <article class="card" data-category="backend">
+          <img src="assets/project2.png" alt="Screenshot of Project Two" loading="lazy">
+          <h3>Project Two: Notes API</h3>
+          <p>A small REST API for creating and searching notes. Replace with your own description.</p>
+          <ul class="badges"><li>Python</li><li>Flask</li><li>MySQL</li></ul>
+          <p class="card-links"><a href="https://github.com/YOUR-USERNAME/project-two">Source code</a> <a href="https://YOUR-DEMO-URL">Live demo</a></p>
+        </article>
+        <article class="card" data-category="web">
+          <img src="assets/project3.png" alt="Screenshot of Project Three" loading="lazy">
+          <h3>Project Three: Course Site</h3>
+          <p>A responsive site built for a class capstone. Replace with your own description.</p>
+          <ul class="badges"><li>HTML</li><li>CSS Grid</li><li>Docker</li></ul>
+          <p class="card-links"><a href="https://github.com/YOUR-USERNAME/project-three">Source code</a> <a href="https://YOUR-USERNAME.github.io/project-three">Live demo</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="opensource">
+      <h2>Open source and capstone</h2>
+      <article class="card wide">
+        <h3>CIT 240 Capstone</h3>
+        <p>Describe your capstone deliverable, the problem it solves, your role, and what you learned about collaborating through Git and pull requests.</p>
+        <p class="card-links"><a href="https://github.com/YOUR-USERNAME/capstone">Capstone repository</a> <a href="https://github.com/OWNER/REPO/pull/1">Open source contribution</a></p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to internships and entry-level roles. The best way to reach me is email.</p>
+      <p class="links">
+        <a class="btn" href="mailto:you@example.com">you@example.com</a>
+        <a class="btn ghost" href="https://github.com/YOUR-USERNAME">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 YOUR NAME. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
